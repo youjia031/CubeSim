@@ -1,6 +1,6 @@
 {
-    "timestamp": "2027-01-01",
-    "version": "IEEE-IRDS-AUTO-2027-01-01",
+    "timestamp": "2027-01-02",
+    "version": "IEEE-IRDS-AUTO-2027-01-02",
     "tsv_latency_base_ns": 3.8,
     "thermal_resistance_k_w": 0.32,
     "ir_drop_baseline_v": 0.08,
